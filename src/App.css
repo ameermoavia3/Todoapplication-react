@@ -1,0 +1,20 @@
+#PakagingList {
+    background-color: #102c47;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 0px;
+}
+
+#PakagingList #btns {
+    display: flex;
+    gap: 10px;
+}
+
+#itemList {
+    display: flex;
+    justify-content: space-around;
+    gap: "30px"
+}
